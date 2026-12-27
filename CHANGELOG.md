@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- **Built, tested and vuln-scanned with Go 1.26.12** (`ci.yml`,
+  `release.yaml`, `security.yml`), for GO-2026-7037, GO-2026-7039,
+  GO-2026-7049, GO-2026-7051 and GO-2026-7052, fixed in 1.26.12. It was
+  1.26.11. `golang.org/x/net` moves to v0.64.0 (from v0.62.0, with x/sys
+  v0.50.0 and x/text v0.44.0). The security scans had failed on main since
+  2026-12-21.
+
 ## [0.64.1] - 2026-11-16
 
 ### Fixed
