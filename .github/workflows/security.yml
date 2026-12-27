@@ -20,7 +20,7 @@ jobs:
       - name: Setup Go
         uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
-          go-version: '1.26.11'
+          go-version: '1.26.12'
       - name: Install govulncheck
         # Pinned: govulncheck v1.4.0 panics ("ForEachElement called on type
         # containing *types.TypeParam") when analyzing code that uses generics,
