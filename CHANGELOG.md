@@ -16,6 +16,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   v0.50.0 and x/text v0.44.0). The security scans had failed on main since
   2026-12-21.
 
+- **The release's docs dispatch uses a GitHub App token, not a PAT**
+  (`release.yaml`). It mints a token from the `spore-host-docs` App, which is
+  installed only on `spore-host/spore-host`, limited to that repo's contents
+  (`DOCS_APP_CLIENT_ID`, `DOCS_APP_PRIVATE_KEY`). The `DOCS_SYNC_TOKEN` PAT
+  it replaces reached every repo its owner could and expired. Without the
+  App configured the step still skips, as before, and the weekly sync
+  catches up.
+
 ## [0.64.1] - 2026-11-16
 
 ### Fixed
